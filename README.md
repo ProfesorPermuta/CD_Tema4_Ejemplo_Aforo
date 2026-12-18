@@ -18,7 +18,7 @@ classDiagram
 - `salir`: resta las personas. Si salen más de las que hay, lanza `IllegalStateException`.
 - En ambos, un número de personas menor o igual que 0 lanza `IllegalArgumentException`.
 
-## Qué se pide:
+## Qué se pide
 
 1. **Diseña** las pruebas por escrito con la plantilla: casos normales, valores límite y casos de error.
 2. **Programa** la clase y sus tests con JUnit 5, siguiendo el formato AAA.
